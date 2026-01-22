@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Expense Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Income & Expense Tracker</h1>
+  <div class="form"><input type="number" id="amount" placeholder="Enter amount">
+  <select id="type">
+    <option value="income">Income</option>
+  <option value="expense">Expense</option></select>
+<input type="date" id="date">
+<button onclick="addTransaction()">Add</button>
+</div>
+  
+  <div class="result">
+    <p>Today Income:<span id="todayIncome">0</span></p>
+    <p>Today Expense:<span id="todayExpense">0</span></p>
+    <p>Monthly Income:<span id="monthIncome">0</span></p>
+    <p>Monthly Expense:<span id="todayIncome">0</span></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
