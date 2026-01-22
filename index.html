@@ -15,14 +15,25 @@
 <input type="date" id="date">
 <button onclick="addTransaction()">Add</button>
 </div>
-  
-  <div class="result">
-    <p>Today Income:<span id="todayIncome">0</span></p>
-    <p>Today Expense:<span id="todayExpense">0</span></p>
-    <p>Monthly Income:<span id="monthIncome">0</span></p>
-    <p>Monthly Expense:<span id="todayIncome">0</span></p>
-  </div>
+<table>
+  <thead>
+    <tr>
+      <th>Today Income</th>
+      <th>Today Expense</th>
+      <th>Monthly Income</th>
+      <th>Monthly Expense</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td id="todayIncome">0</td>
+      <td id="todayExpense">0</td>
+      <td id="MonthlyExpense">0</td>
+      <td id="MonthlyExpense">0</td>
 
+    </tr>
+  </tbody>
+</table>
   <script src="script.js"></script>
 </body>
 </html>
